@@ -5,7 +5,7 @@ compatibility: "Self-contained Spec Kit Skill with bundled runtime bootstrap; ex
 metadata:
   author: "github-spec-kit"
   source: "templates/commands/analyze.md"
-  version: "1.4.8"
+  version: "1.4.9"
 ---
 
 
