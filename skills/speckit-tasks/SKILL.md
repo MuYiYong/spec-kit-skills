@@ -5,7 +5,7 @@ compatibility: "Self-contained Spec Kit Skill with bundled runtime bootstrap; ex
 metadata:
   author: "github-spec-kit"
   source: "templates/commands/tasks.md"
-  version: "1.4.9"
+  version: "1.5.0"
 ---
 
 
