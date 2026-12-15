@@ -5,7 +5,7 @@ compatibility: "Self-contained Spec Kit Skill with bundled runtime bootstrap; ex
 metadata:
   author: "github-spec-kit"
   source: "templates/commands/plan.md"
-  version: "1.5.0"
+  version: "1.5.1"
 ---
 
 
